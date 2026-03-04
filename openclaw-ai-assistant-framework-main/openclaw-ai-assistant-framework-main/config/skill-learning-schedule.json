@@ -1,0 +1,33 @@
+{
+  "version": "1.1",
+  "updated": "2026-03-04",
+  "user_identity": "独立站/电商运营主理人",
+  "schedule": {
+    "00:00-12:00": {
+      "name": "视觉创作与前端分析时段",
+      "focus": "视频剪辑、图片创作、网站分析类技能",
+      "keywords": [
+        "image", "video", "creation", "design", "rendering",
+        "web_analysis", "site-audit", "performance", "uiux", "seo",
+        "editing", "creative"
+      ]
+    },
+    "12:00-24:00": {
+      "name": "客户服务与流量运营时段",
+      "focus": "客服接管、流量数据分析、自动化运营",
+      "keywords": [
+        "cs", "customer-service", "ticket", "email", "support",
+        "traffic_data", "analytics", "roas", "conversion", "funnel",
+        "automation", "marketing"
+      ]
+    }
+  },
+  "hourly_rotation": {
+    "00-04": ["image", "design", "creation", "rendering"],
+    "04-08": ["video", "editing", "production", "creative"],
+    "08-12": ["web_analysis", "site-audit", "seo", "performance"],
+    "12-16": ["cs", "ticket", "customer-service", "support"],
+    "16-20": ["traffic_data", "analytics", "roas", "funnel"],
+    "20-24": ["cs", "automation", "traffic_data", "marketing"]
+  }
+}

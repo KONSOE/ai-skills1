@@ -1,0 +1,50 @@
+{
+  "version": 3,
+  "pools": {
+    "video": {
+      "name": "视频池",
+      "description": "处理短视频分镜脚本、视频素材多模态理解与创意提炼",
+      "primary": "qwen3.5-plus",
+      "fallback": "kimi-k2.5",
+      "use_cases": ["视频策划", "分镜脚本", "视频内容分析", "字幕提取"],
+      "keywords": ["视频", "剪辑", "脚本", "分镜", "动态"]
+    },
+    "cs": {
+      "name": "客服池",
+      "description": "极速响应桌面外设产品的售前售后咨询、自动化处理商务邮件退换货请求",
+      "primary": "MiniMax-M2.5",
+      "fallback": "glm-4.7",
+      "use_cases": ["客户咨询", "邮件回复", "售后工单", "自动话术"],
+      "keywords": ["客服", "回复", "邮件", "售后", "沟通"]
+    },
+    "image": {
+      "name": "图创池",
+      "description": "解析竞品视觉风格、生成高质量的产品渲染图提示词、排版创意构思",
+      "primary": "kimi-k2.5",
+      "fallback": "qwen3.5-plus",
+      "use_cases": ["图片创作", "视觉解析", "提示词生成", "排版建议"],
+      "keywords": ["图片", "创作", "视觉", "渲染", "海报"]
+    },
+    "traffic_data": {
+      "name": "流量数据池",
+      "description": "深度挖掘广告投放ROI、转化率漏斗模型分析、报表总结与趋势预测",
+      "primary": "qwen3-max-2026-01-23",
+      "fallback": "glm-5",
+      "use_cases": ["流量分析", "数据报表", "转化率洞察", "用户画像"],
+      "keywords": ["数据", "流量", "转化", "报表", "统计"]
+    },
+    "web_analysis": {
+      "name": "网站分析池",
+      "description": "独立站SEO埋点优化、页面加载性能代码排查、整体架构逻辑梳理",
+      "primary": "glm-5",
+      "fallback": "qwen3-coder-plus",
+      "use_cases": ["网站诊断", "SEO优化", "代码审查", "页面逻辑"],
+      "keywords": ["网站", "独立站", "SEO", "性能", "页面"]
+    }
+  },
+  "default_pool": "cs",
+  "health_check": {
+    "interval_hours": 6,
+    "checks": ["api_reachable", "token_balance", "rate_limit", "response_time"]
+  }
+}
